@@ -2,8 +2,8 @@
 // block. Both are MD KIT's pad effects (OP-XY-MNMD, machines/mdkit), written from
 // scratch. Choices are the indexes of extension.json's lists.
 #pragma once
-#include <opxy/drumline_page.hpp>
-#include <opxy/q31.hpp>
+#include <opxy/extension/DrumlinePage.hpp>
+#include <opxy/math/Q31.hpp>
 
 namespace opxy { namespace extensions { namespace drumline_page {
 // The parameters, in extension.json's order.

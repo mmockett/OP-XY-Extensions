@@ -1,7 +1,7 @@
 // Drumline page 2: a second page on stock Drumline with each key's FILTER, SRR,
 // FX I and FX II, and their step locks. The SDK keeps the page, its storage,
 // locks and sends (extension.json's drumline_page); this supplies the sound.
-#include <opxy/extension.hpp>
+#include <opxy/extension/Extension.hpp>
 #include "page_dsp.hpp"
 
 namespace opxy { namespace extensions { namespace drumline_page {
