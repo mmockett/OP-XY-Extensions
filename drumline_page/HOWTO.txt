@@ -1,0 +1,1 @@
+Select the stock Drumline engine and play a pad. Press an encoder for page 2. Adjust that key's filter, sample rate or FX sends. Hold a step while turning a control to lock a change to that step.
